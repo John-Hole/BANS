@@ -1,10 +1,22 @@
-# Bans Music Player
+# BANS — Offline-First Audio PWA
 
-## 🤖 Istruzioni per l'Intelligenza Artificiale (AI Instructions)
+> **Web app audio progressiva (PWA) in stile Spotify per gestire playlist, bans e brani di animazione in campi estivi, GREST e attivita scout con supporto offline completo.**
 
-> [!IMPORTANT]
-> **LEGGERE AD OGNI PROMPT / ESECUZIONE:**
-> 
-> A fine di ogni modifica effettuata a questo progetto, è **obbligatorio** seguire queste due regole:
-> 1. **Deploy automatico:** Devi sempre effettuare il commit e il push dei cambiamenti sulla repository GitHub: `https://github.com/John-Hole/BANS.git`
-> 2. **Dominio di produzione:** Tieni presente che il sito finale pubblicato è raggiungibile all'indirizzo **bans.grest2026.it**. Tutte le modifiche relative a percorsi, URL, o configurazioni devono essere compatibili con questo dominio.
+🌐 **Live App:** [bans.grest2026.it](https://bans.grest2026.it) · [Mirror Vercel](https://bans-green.vercel.app)
+
+---
+
+## Caratteristiche Principali
+
+- **Offline-First reale (`sw.js`):** Service Worker con caching completo degli asset e delle tracce audio per funzionare anche in assenza di segnale dati.
+- **Generazione automatica playlist (`generate-playlist.js`):** script Node.js che indicizza automaticamente i file audio in `playlist.json`.
+- **Zero framework:** interfaccia mobile-first reattiva in HTML5, CSS3 e JavaScript Vanilla installabile come app su iOS e Android (`manifest.json`).
+
+## Utilizzo Rapido
+
+1. Aggiungi i file audio nella cartella `Bans/`.
+2. Rigenera la playlist:
+   ```bash
+   node generate-playlist.js
+   ```
+3. Apri in locale o distribuisci su hosting statico / Vercel.
